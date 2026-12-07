@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of tlders/domain-prices.** Not for installation: use [Packagist](https://packagist.org/packages/tlders/domain-prices) or the [upstream repository](https://github.com/TLDers/tlders-flarum).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/tlders-tlders-flarum/tree/archive/v1.0.0) · License: `GPL-2.0-only` · Flarum: `^1.8.0 || ^2.0`
+**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/tlders-tlders-flarum/tree/archive/v1.0.0) · License: `GPL-2.0-only` · Flarum: `^1.8.0 || ^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-07 | `^1.8.0 || ^2.0` | [Browse](https://github.com/flarchive/tlders-tlders-flarum/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/tlders-tlders-flarum.json](https://github.com/flarchive/archive-index/blob/main/packages/tlders-tlders-flarum.json)
 
