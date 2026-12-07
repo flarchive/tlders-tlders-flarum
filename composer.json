@@ -1,0 +1,27 @@
+{
+    "name": "tlders/domain-prices",
+    "description": "Adds a [tlders]com[/tlders] BBCode that shows the cheapest registrars for a TLD, with live prices from TLDers.com.",
+    "keywords": ["flarum", "domains", "bbcode", "tld", "registrar"],
+    "type": "flarum-extension",
+    "license": "GPL-2.0-only",
+    "homepage": "https://www.tlders.com/widget",
+    "support": {
+        "source": "https://github.com/TLDers/tlders-flarum"
+    },
+    "authors": [
+        { "name": "TLDers", "homepage": "https://www.tlders.com", "role": "Developer" }
+    ],
+    "require": {
+        "flarum/core": "^1.8.0 || ^2.0"
+    },
+    "autoload": {
+        "psr-4": { "TLDers\\DomainPrices\\": "src/" }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "TLDers Domain Prices",
+            "category": "feature",
+            "icon": { "name": "fas fa-globe", "backgroundColor": "#2563eb", "color": "#ffffff" }
+        }
+    }
+}
